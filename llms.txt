@@ -1,0 +1,18 @@
+# Qur'an Focus
+
+> An iPhone app that keeps the apps you choose closed until you have read your daily portion of the Qur'an aloud, on the printed King Fahd Madinah mushaf (Hafs, 604 pages). Recognition runs on the iPhone, offline; the words turn blue as they are read, a missed word is underlined in red to read again, and a card asks the reader to slow down when they read too fast ("Give the Qur'an its due time").
+
+Key facts:
+- Platform: iPhone, iOS 18 or later. Not on Android or iPad.
+- Blocking uses Apple's Screen Time, for the person's own choice on their own iPhone. It can be turned off at any time in iPhone Settings → Screen Time → Apps with Screen Time Access → Qur'an Focus.
+- Daily portion: from half a page to three pages, or more up to a juz' (20 pages), carried on from where the reader stopped.
+- Checking compares the words read with the mushaf. It does not check harakat or tajwid.
+- Privacy: no account, no advertising, no tracking; the voice is never recorded, kept or sent. Usage data only if the person says yes.
+- Price: free to use (reading, checking, progress, streak, unlocking, reminders; one blocked app at a time). Qur'an Focus Plus, optional: unlimited apps, categories and websites, a reading calendar, weekly history, a finish date and the Deen vs Dunya report; £4.99 a month or £39.99 a year in the UK, 7 days free for new subscribers.
+- Contact: quranfocusapp@gmail.com
+
+## Pages
+- [Home](https://quranfocus.io/): what the app does, how it works, pricing and questions
+- [Support](https://quranfocus.io/support/): help with blocking, recognition and reminders
+- [Privacy policy](https://quranfocus.io/privacy/): what stays on the iPhone and what can leave it
+- [Credits](https://quranfocus.io/credits/): photographs, fonts and translation

@@ -1,41 +1,375 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Qur’an Focus</title>
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qur’an Focus: the Qur’an first, read slowly, then your apps</title>
+<meta name="description" content="The feed is fast. The Qur’an is read in measure. Qur’an Focus keeps your apps closed until you’ve read your portion aloud, word by word. Free for iPhone.">
+<link rel="canonical" href="https://quranfocus.io/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#0b1311">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="application-name" content="Qur’an Focus">
+<meta name="apple-mobile-web-app-title" content="Qur’an Focus">
+<!-- The Smart App Banner: Tools/site/set_app_store_id.py turns it on once the app is live. -->
+<!-- <meta name="apple-itunes-app" content="app-id=APP_ID"> -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Qur’an Focus">
+<meta property="og:url" content="https://quranfocus.io/">
+<meta property="og:title" content="Qur’an Focus: the Qur’an first, then your apps">
+<meta property="og:description" content="Your apps stay closed until you’ve read your portion aloud, slowly and word by word, on the printed Madinah muṣḥaf.">
+<meta property="og:image" content="https://quranfocus.io/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The word Focus over an open muṣḥaf at night, with the words: The Qur’an first. Read slowly. Then everything else.">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Qur’an Focus: the Qur’an first, then your apps">
+<meta name="twitter:description" content="Your apps stay closed until you’ve read your portion aloud, slowly and word by word.">
+<meta name="twitter:image" content="https://quranfocus.io/og-image.jpg">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="assets/fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var d=document.documentElement;d.classList.replace("no-js","js");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("motion");})();</script>
+<script src="assets/js/site.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "Organization", "@id": "https://quranfocus.io/#org", "name": "Qur’an Focus", "url": "https://quranfocus.io/",
+      "logo": "https://quranfocus.io/assets/icon-512.png", "email": "quranfocusapp@gmail.com",
+      "contactPoint": { "@type": "ContactPoint", "contactType": "customer support", "email": "quranfocusapp@gmail.com", "availableLanguage": ["English"] } },
+    { "@type": "WebSite", "@id": "https://quranfocus.io/#website", "url": "https://quranfocus.io/", "name": "Qur’an Focus",
+      "inLanguage": "en", "publisher": { "@id": "https://quranfocus.io/#org" } },
+    { "@type": "WebPage", "@id": "https://quranfocus.io/#webpage", "url": "https://quranfocus.io/",
+      "name": "Qur’an Focus: the Qur’an first, read slowly, then your apps", "isPartOf": { "@id": "https://quranfocus.io/#website" },
+      "about": { "@id": "https://quranfocus.io/#app" }, "primaryImageOfPage": "https://quranfocus.io/og-image.jpg", "inLanguage": "en" },
+    { "@type": "MobileApplication", "@id": "https://quranfocus.io/#app", "name": "Qur’an Focus",
+      "alternateName": ["Quran Focus", "Qur'an Focus"],
+      "operatingSystem": "iOS 18.0 or later", "applicationCategory": "ReferenceApplication",
+      "applicationSubCategory": "Qur’an reading and app blocking",
+      "description": "Keeps the apps you choose closed until you have read your daily portion of the Qur’an aloud on the printed Madinah muṣḥaf, word by word and in measure. Recognition runs on the iPhone; a card asks you to slow down if you rush.",
+      "image": "https://quranfocus.io/og-image.jpg",
+      "screenshot": ["https://quranfocus.io/assets/img/screen-reader.webp", "https://quranfocus.io/assets/img/screen-today.webp", "https://quranfocus.io/assets/img/screen-shield.webp", "https://quranfocus.io/assets/img/screen-progress.webp"],
+      "featureList": ["Read aloud on the King Fahd Madinah muṣḥaf (Ḥafṣ), all 604 pages", "Words turn blue as you read them; a missed word is underlined to read again", "A card asks you to slow down when you read too fast", "Apps you choose stay closed until your daily portion is read", "Recognition on the iPhone: your voice never leaves it", "Daily portion from half a page, a streak with rest days, reminders, saved minutes"],
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP", "category": "free" }, "publisher": { "@id": "https://quranfocus.io/#org" } },
+    { "@type": "FAQPage", "@id": "https://quranfocus.io/#faq", "mainEntity": [
+      { "@type": "Question", "name": "Does it make me read slowly?", "acceptedAnswer": { "@type": "Answer", "text": "It asks you to. The words turn blue only as you say them, a missed word is underlined in red to read again, and if you read too fast a gold card appears: “Slow down and read clearly. Give the Qur’an its due time.”" } },
+      { "@type": "Question", "name": "Does it check my tajwīd?", "acceptedAnswer": { "@type": "Answer", "text": "No. It compares the words you read with the muṣḥaf. It does not check ḥarakāt or tajwīd." } },
+      { "@type": "Question", "name": "Is my voice recorded or sent anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Recognition runs on your iPhone, without the internet. The audio is never saved or sent, and there is no account." } },
+      { "@type": "Question", "name": "How much do I read each day?", "acceptedAnswer": { "@type": "Answer", "text": "You choose: from half a page to three pages, or more, up to a juz’. Each day carries on from where you stopped." } },
+      { "@type": "Question", "name": "What if I need an app before I have read?", "acceptedAnswer": { "@type": "Answer", "text": "Keep saved minutes by reading a little extra. And blocking can always be turned off: iPhone Settings → Screen Time → Apps with Screen Time Access → Qur’an Focus." } },
+      { "@type": "Question", "name": "Is it free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Reading, checking, saving your place, unlocking and reminders are free and never depend on a purchase; the free plan blocks one app at a time. Plus adds unlimited apps, categories and websites and your reading statistics." } },
+      { "@type": "Question", "name": "Which devices?", "acceptedAnswer": { "@type": "Answer", "text": "iPhone with iOS 18 or later. It is not on Android or iPad." } }
+    ] }
+  ]
+}
+</script>
 </head>
 <body>
-<main>
-<h1>Qur’an Focus</h1>
-<p class="lede">Read first, then your apps. Qur’an Focus keeps the apps you choose closed until you have read your
-Qur’an aloud for the day.</p>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
 
-<h2>How it works</h2>
-<ul>
-<li>Choose how much to read each day, from half a page.</li>
-<li>Read aloud on the printed Madinah muṣḥaf (Ḥafṣ). The words turn blue as you read them; a red underline asks you to read a
-word again. It checks the words you read, not ḥarakāt or tajwīd.</li>
-<li>Choose apps and websites with Apple’s Screen Time. They open once you have read.</li>
-</ul>
-<p>Reading and recognition happen on your iPhone: your voice never leaves it. Simple usage data is sent only if you say yes:
-<a href="privacy/">privacy policy</a>.</p>
+<header class="hdr" data-hdr>
+  <div class="hdr__bar">
+    <a class="hdr__brand" href="#hero"><i aria-hidden="true"></i>Qur’an Focus</a>
+    <nav class="hdr__nav" id="nav" aria-label="Main">
+      <a class="link" href="#rails">The app</a>
+      <a class="link" href="#slow">Read slowly</a>
+      <a class="link" href="#steps">How it works</a>
+      <a class="link" href="#prices">Pricing</a>
+      <a class="link" href="#visit">Help</a>
+    </nav>
+    <a class="btn btn--solid hdr__cta" href="mailto:quranfocusapp@gmail.com?subject=Tell%20me%20when%20Qur%E2%80%99an%20Focus%20is%20out" data-appstore><span data-launch-label="Get the app">Coming soon</span><svg class="btn__arrow" viewBox="0 0 28 12" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    <button class="icon-btn hdr__menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-menu><span></span><span></span></button>
+  </div>
+</header>
 
-<h2>Help</h2>
-<ul>
-<li><strong>Blocking won’t let you in and you need it to:</strong> iPhone Settings → Screen Time → Apps with Screen Time
-Access → Qur’an Focus, and turn it off (with Strict protection, this asks for the Screen Time code). Turn it on again
-in the app later.</li>
-<li><strong>Words are not caught:</strong> read a little louder and closer, in a quiet place. Settings → Reading →
-How checking works.</li>
-<li><strong>Reminders don’t arrive:</strong> iPhone Settings → Apps → Qur’an Focus → Notifications → Allow
-Notifications.</li>
-</ul>
+<main id="main">
+  <!-- HERO -->
+  <section id="hero" class="hero" aria-labelledby="hero-title" data-hero>
+    <div class="hero__card marks" data-hero-card>
+      <figure class="hero__photo">
+        <picture>
+          <source type="image/avif" srcset="assets/img/mushaf-dark-960.avif 960w, assets/img/mushaf-dark-1920.avif 1920w" sizes="100vw">
+          <img src="assets/img/mushaf-dark-1920.webp" srcset="assets/img/mushaf-dark-960.webp 960w, assets/img/mushaf-dark-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="An illuminated muṣḥaf open on a wooden stand in a dark room" fetchpriority="high">
+        </picture>
+      </figure>
+      <div class="hero__wordclip" aria-hidden="true"><p class="hero__word display" style="--len:5" data-letters><span>F</span><span>o</span><span>c</span><span>u</span><span>s</span></p></div>
+      <div class="hero__device" aria-hidden="true">
+        <div class="phone">
+          <picture><source type="image/avif" srcset="assets/img/screen-reader.avif"><img src="assets/img/screen-reader.webp" width="660" height="1434" alt=""></picture>
+        </div>
+        <div class="note note--gold"><svg viewBox="0 0 64 40"><path d="M10 28c0-11 9-19 21-19s21 8 21 19z"/><path d="M52 24c3-1 6-4 9-3 2 1 1 5-2 6l-7 1"/><path d="M14 28l-3 7h6l2-7M44 28l2 7h6l-3-7"/><path d="M20 15l5 6 8-9 8 9 5-6"/></svg><span><b>You’re reading too fast</b>Give the Qur’an its due time.</span></div>
+        <div class="note note--cream"><img src="assets/img/logo-96.png" width="30" height="30" alt=""><span><b>Read 2 pages first</b>Then your apps open.</span></div>
+        <div class="note note--green"><span class="dot"></span><span><b>Apps open</b>15 min of use</span></div>
+      </div>
+      <div class="hero__info">
+        <h1 class="hero__title" id="hero-title">The Qur’an first. Read slowly. Then everything else.</h1>
+        <p class="hero__lead">Qur’an Focus keeps the apps you choose closed until you’ve read your portion aloud, word by word, on the printed Madinah muṣḥaf.</p>
+        <p class="hero__addr">For iPhone · iOS 18 or later<br>Free to use · no account</p>
+      </div>
+      <div class="hero__side">
+        <a class="btn" href="#rails"><span>See the app</span><svg class="btn__arrow" viewBox="0 0 28 12" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <p class="hero__hours"><i aria-hidden="true"></i>Listening only while you read</p>
+      </div>
+    </div>
+  </section>
 
-<h2>Contact</h2>
-<p><a href="mailto:quranfocusapp@gmail.com">quranfocusapp@gmail.com</a>. If you are testing with TestFlight, you
-can also take a screenshot and tap Share Beta Feedback.</p>
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Read aloud<i></i><em>Word by word</em><i></i>In measure<i></i><em>Then your apps</em><i></i>On your iPhone<i></i><em>No account</em><i></i></span>
+      <span>Read aloud<i></i><em>Word by word</em><i></i>In measure<i></i><em>Then your apps</em><i></i>On your iPhone<i></i><em>No account</em><i></i></span>
+    </div>
+  </div>
+
+  <div class="logos" aria-label="What Qur’an Focus reads with">
+    <p>Built around</p>
+    <span>The King Fahd muṣḥaf</span><span>Ḥafṣ from ʿĀṣim</span><span>604 printed pages</span><span>Apple’s Screen Time</span><span>Recognition on your iPhone</span>
+  </div>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="story__card card on-cream marks">
+      <h2 class="story__title h2" id="story-title" data-reveal="up">Nobody needs another feed. They need one page, read slowly.</h2>
+      <figure class="story__photo print" data-reveal="drop">
+        <picture><source type="image/avif" srcset="assets/img/night-story-phone.avif"><img src="assets/img/night-story-phone.webp" width="736" height="920" alt="A phone lying face down on white linen" loading="lazy" decoding="async"></picture>
+      </figure>
+      <div class="story__body">
+        <p class="story__text lead" data-reveal="up">Most of us don’t leave the Qur’an on purpose. The phone is closer and the feed is louder. Qur’an Focus turns the order around: the apps that pull you away wait behind your reading, and the reading itself asks you to slow down, so the time you give the Qur’an is time you actually spend with it.</p>
+        <ul class="facts">
+          <li data-reveal="up"><strong>604</strong><span>printed pages, carried on from where you stopped</span></li>
+          <li data-reveal="up"><strong>½</strong><span>a page: the smallest daily portion</span></li>
+          <li data-reveal="up"><strong>0</strong><span>seconds of your voice ever saved or sent</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE APP, on a sideways rail -->
+  <section id="rails" class="rails" aria-labelledby="rails-title" data-rails>
+    <div class="rails__pin">
+      <div class="rails__track" data-track>
+        <div class="rails__intro">
+          <h2 class="h2" id="rails-title">Six parts, one habit</h2>
+          <p class="lead muted">Everything in the app serves the reading. Nothing to scroll and no ads between pages.</p>
+          <a class="link" href="#steps">How a day goes</a>
+        </div>
+        <article class="cover cover--green marks">
+          <figure class="cover__photo print print--screen"><picture><source type="image/avif" srcset="assets/img/screen-reader.avif"><img src="assets/img/screen-reader.webp" width="660" height="1434" alt="The reading page on Āl ʿImrān, the words read so far in blue" loading="lazy" decoding="async"></picture></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:4">Page</p></div>
+          <div class="cover__info"><h3 class="cover__price">The printed muṣḥaf</h3><p class="cover__text">The King Fahd Madinah muṣḥaf, all 604 pages, line for line.</p></div>
+        </article>
+        <article class="cover cover--cream marks">
+          <figure class="cover__photo print print--cream"><picture><source type="image/avif" srcset="assets/img/night-blue-mushaf.avif"><img src="assets/img/night-blue-mushaf.webp" width="736" height="920" alt="A muṣḥaf open in sunlight on a pale table" loading="lazy" decoding="async"></picture></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:4">Blue</p></div>
+          <div class="cover__info"><h3 class="cover__price">Every word, heard</h3><p class="cover__text">Words turn blue only as you say them. A missed one is underlined in red.</p></div>
+        </article>
+        <article class="cover cover--olive marks">
+          <figure class="cover__photo print print--olive"><picture><source type="image/avif" srcset="assets/img/night-slow-dome.avif"><img src="assets/img/night-slow-dome.webp" width="577" height="721" alt="Looking up into a mosque’s golden dome" loading="lazy" decoding="async"></picture><span class="cover__card"><b>You’re reading too fast</b>Slow down and read clearly.</span></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:4">Slow</p></div>
+          <div class="cover__info"><h3 class="cover__price">The gold card</h3><p class="cover__text">Rush, and it asks you to give the Qur’an its due time.</p></div>
+        </article>
+        <article class="cover cover--green marks">
+          <figure class="cover__photo print print--screen"><picture><source type="image/avif" srcset="assets/img/screen-shield.avif"><img src="assets/img/screen-shield.webp" width="660" height="1434" alt="A blocked app: Read 2 pages first, with Read now" loading="lazy" decoding="async"></picture></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:6">Shield</p></div>
+          <div class="cover__info"><h3 class="cover__price">Read first</h3><p class="cover__text">A blocked app shows Read now, straight to your page. Screen Time does the blocking.</p></div>
+        </article>
+        <article class="cover cover--cream marks">
+          <figure class="cover__photo print print--screen"><picture><source type="image/avif" srcset="assets/img/screen-today.avif"><img src="assets/img/screen-today.webp" width="660" height="1434" alt="Home: today’s reading, apps blocked and the last seven days" loading="lazy" decoding="async"></picture></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:6">Streak</p></div>
+          <div class="cover__info"><h3 class="cover__price">Rest days included</h3><p class="cover__text">Seven days read earn a rest day, for the day life happens.</p></div>
+        </article>
+        <article class="cover cover--olive marks">
+          <figure class="cover__photo print print--screen"><picture><source type="image/avif" srcset="assets/img/screen-progress.avif"><img src="assets/img/screen-progress.webp" width="660" height="1434" alt="Progress: the khatm by juz’, the month’s calendar and the weeks" loading="lazy" decoding="async"></picture></figure>
+          <div class="cover__wordbox fillbox"><p class="cover__word display fill" style="--len:5">Khatm</p></div>
+          <div class="cover__info"><h3 class="cover__price">With Plus</h3><p class="cover__text">A reading calendar, weekly history and the date you’ll finish.</p></div>
+        </article>
+      </div>
+    </div>
+    <div class="swipe-dots" data-dots="rails" aria-hidden="true"></div>
+  </section>
+
+  <!-- PRICES -->
+  <section id="prices" aria-labelledby="prices-title">
+    <div class="prices__card card on-olive marks">
+      <div class="prices__head">
+        <h2 class="h2" id="prices-title" data-reveal="up">Priced for a habit, not your attention</h2>
+        <p class="lead">No ads and no account. Reading, checking, saving your place and unlocking never depend on a purchase.</p>
+        <figure class="prices__photo print print--olive">
+          <picture><source type="image/avif" srcset="assets/img/night-prices-window.avif"><img src="assets/img/night-prices-window.webp" width="736" height="589" alt="A carved frame open to the blue sky" loading="lazy" decoding="async"></picture>
+        </figure>
+      </div>
+      <div>
+        <ul class="prices">
+          <li class="price" data-reveal="wipe"><h3 class="price__name">Free</h3><p class="price__note">Read aloud with checking, one app blocked, your place, streak and reminders</p><p class="price__cost">£0<small>forever</small></p></li>
+          <li class="price" data-reveal="wipe"><h3 class="price__name">Plus, monthly</h3><p class="price__note">Unlimited apps, categories and websites, the calendar, weeks, finish date and Deen vs Dunya</p><p class="price__cost">£4.99<small>a month</small></p></li>
+          <li class="price" data-reveal="wipe"><h3 class="price__name">Plus, yearly</h3><p class="price__note">The same, for a third less than monthly</p><p class="price__cost">£39.99<small>a year · £3.33 a month</small></p></li>
+          <li class="price" data-reveal="wipe"><h3 class="price__name">The free week</h3><p class="price__note">For new subscribers, through the App Store. Cancel any time in your Apple Account</p><p class="price__cost">7<small>days free</small></p></li>
+        </ul>
+        <p class="prices__foot"><span>UK prices; the App Store shows your country’s. Plus renews unless cancelled 24 hours before the period ends.</span><a class="link" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of Use</a><a class="link" href="privacy/">Privacy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATEMENT: SLOW -->
+  <section id="slow" class="again" aria-labelledby="slow-title" data-knock>
+    <div class="again__stage">
+      <figure class="again__photo" aria-hidden="true">
+        <picture class="again__full"><source type="image/avif" srcset="assets/img/night-slow-light-1280.avif 1280w, assets/img/night-slow-light-2560.avif 2560w" sizes="100vw"><img src="assets/img/night-slow-light-2560.webp" srcset="assets/img/night-slow-light-1280.webp 1280w, assets/img/night-slow-light-2560.webp 2560w" sizes="100vw" width="2560" height="1707" alt="" loading="lazy" decoding="async"></picture>
+      </figure>
+      <div class="again__knock fillbox" aria-hidden="true" data-knock-layer><p class="again__word display fill" style="--len:4">Slow</p></div>
+      <div class="again__card again__card--right card on-cream marks">
+        <p class="ar" lang="ar" dir="rtl">وَرَتِّلِ ٱلْقُرْءَانَ تَرْتِيلًا</p>
+        <h2 class="again__title" id="slow-title">The feed is fast. The Qur’an is read in measure.</h2>
+        <p>The words turn blue only as you say them. Read too fast and a gold card appears: “Slow down and read clearly. Give the Qur’an its due time.” There is no timer on your reading, so the only thing left to do is read it well.</p>
+        <p class="again__cite">“…and chant the Qur’an in measure.” Al-Muzzammil 73:4 · Pickthall</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="steps" class="sell" aria-labelledby="steps-title">
+    <div class="sell__intro">
+      <h2 class="h2" id="steps-title" data-reveal="up">Back in four steps</h2>
+      <p class="lead muted">Set it once. After that, every day starts with the Qur’an without you having to decide it again.</p>
+      <a class="btn btn--solid" href="mailto:quranfocusapp@gmail.com?subject=Tell%20me%20when%20Qur%E2%80%99an%20Focus%20is%20out" data-appstore><span data-launch-label="Get the app">Tell me when it’s out</span><svg class="btn__arrow" viewBox="0 0 28 12" aria-hidden="true"><path d="M0 6h26M21 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+    </div>
+    <ol class="steps" data-steps>
+      <li class="step on-cream marks">
+        <div class="step__text"><h3 class="step__title">Choose the apps</h3><p>Pick the ones that pull you away, with Apple’s Screen Time. One on the free plan, as many as you like with Plus.</p></div>
+        <figure class="step__photo print print--cream"><picture><source type="image/avif" srcset="assets/img/screen-blocking.avif"><img src="assets/img/screen-blocking.webp" width="660" height="1434" alt="App blocking: blocked until you read, then open for 15 minutes of use" loading="lazy" decoding="async"></picture></figure>
+      </li>
+      <li class="step on-green marks">
+        <div class="step__text"><h3 class="step__title">Set your portion</h3><p>From half a page to three, or up to a juz’. Each day carries on from where you stopped.</p></div>
+        <figure class="step__photo print"><picture><source type="image/avif" srcset="assets/img/night-step-niche.avif"><img src="assets/img/night-step-niche.webp" width="675" height="844" alt="Muṣḥafs resting in an arched niche in a white wall" loading="lazy" decoding="async"></picture></figure>
+      </li>
+      <li class="step on-olive marks">
+        <div class="step__text"><h3 class="step__title">Read aloud, slowly</h3><p>On the printed page. The words turn blue as you say them; recognition runs on your iPhone and keeps nothing.</p></div>
+        <figure class="step__photo print print--olive"><picture><source type="image/avif" srcset="assets/img/night-step-mushaf.avif"><img src="assets/img/night-step-mushaf.webp" width="736" height="921" alt="An open muṣḥaf beside prayer beads in warm light" loading="lazy" decoding="async"></picture></figure>
+      </li>
+      <li class="step on-cream marks">
+        <div class="step__text"><h3 class="step__title">Then, everything else</h3><p>Portion done, your apps open for the time you set. Tomorrow, a blocked app’s Read now takes you straight back to your page.</p></div>
+        <figure class="step__photo print print--cream"><picture><source type="image/avif" srcset="assets/img/screen-complete.avif"><img src="assets/img/screen-complete.webp" width="660" height="1434" alt="The session’s end: a 12-day streak and the apps open" loading="lazy" decoding="async"></picture></figure>
+      </li>
+    </ol>
+  </section>
+
+  <!-- THE FIRST WEEK -->
+  <section id="week" aria-labelledby="week-title">
+    <div class="drops__card card on-green marks">
+      <div class="drops__head">
+        <h2 class="h2" id="week-title" data-reveal="up">Your first week back</h2>
+        <p class="lead">What it can look like. No race, no timer: only the next page.</p>
+      </div>
+      <ul class="drops__list">
+        <li class="drop" data-reveal="wipe"><p class="drop__date"><span class="drop__day">01</span><span class="drop__month">Day</span></p><div class="drop__body"><h3 class="drop__title">Bismillah</h3><p class="drop__text">Half a page before the feed. Shorter than one video.</p></div><span class="drop__tag">½ page</span></li>
+        <li class="drop" data-reveal="wipe"><p class="drop__date"><span class="drop__day">02</span><span class="drop__month">Day</span></p><div class="drop__body"><h3 class="drop__title">The reminder</h3><p class="drop__text">At the time you chose, your page is waiting where you stopped.</p></div><span class="drop__tag">Reminders</span></li>
+        <li class="drop" data-reveal="wipe"><p class="drop__date"><span class="drop__day">04</span><span class="drop__month">Day</span></p><div class="drop__body"><h3 class="drop__title">Too fast</h3><p class="drop__text">The gold card. You slow down, and the ayat read differently.</p></div><span class="drop__tag">In measure</span></li>
+        <li class="drop" data-reveal="wipe"><p class="drop__date"><span class="drop__day">05</span><span class="drop__month">Fri</span></p><div class="drop__body"><h3 class="drop__title">A look back</h3><p class="drop__text">Friday’s reminder counts your week and points you to al-Kahf’s page.</p></div><span class="drop__tag">Friday</span></li>
+        <li class="drop" data-reveal="wipe"><p class="drop__date"><span class="drop__day">07</span><span class="drop__month">Day</span></p><div class="drop__body"><h3 class="drop__title">A rest day earned</h3><p class="drop__text">Seven days read, one held for the day life gets in the way.</p></div><span class="drop__tag drop__tag--soon">Streak</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- WORDS -->
+  <section id="words" aria-labelledby="words-title">
+    <div class="voices__card card on-olive marks">
+      <h2 class="h2 voices__title" id="words-title" data-reveal="up">Words to come back to</h2>
+      <div class="voices__row">
+        <ul class="voices__list" data-marquee>
+          <li class="voice"><blockquote><p>Verily in the remembrance of Allah do hearts find rest!</p></blockquote><p class="voice__who">Ar-Raʿd 13:28<span>Pickthall</span></p></li>
+          <li class="voice"><blockquote><p>Will they then not meditate on the Qur’an, or are there locks on the hearts?</p></blockquote><p class="voice__who">Muḥammad 47:24<span>Pickthall</span></p></li>
+          <li class="voice"><blockquote><p>In truth We have made the Qur’an easy to remember.</p></blockquote><p class="voice__who">Al-Qamar 54:17<span>Pickthall</span></p></li>
+          <li class="voice"><blockquote><p>The most beloved deeds to Allah are constant, even if small.</p></blockquote><p class="voice__who">The Prophet ﷺ<span>al-Bukhārī 6464</span></p></li>
+          <li class="voice"><blockquote><p>Whoever reads the Qur’an with difficulty has two rewards.</p></blockquote><p class="voice__who">The Prophet ﷺ<span>Muslim 798</span></p></li>
+          <li class="voice"><blockquote><p>Two blessings many people lose out on: health and free time.</p></blockquote><p class="voice__who">The Prophet ﷺ<span>al-Bukhārī 6412</span></p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="lookbook" aria-labelledby="gallery-title">
+    <div class="lookbook__stage" data-gallery>
+      <figure class="shot shot--a" data-speed="0.12"><picture><source type="image/avif" srcset="assets/img/night-g-rows.avif"><img src="assets/img/night-g-rows.webp" width="736" height="981" alt="Rows of worshippers in prostration, seen from above" loading="lazy" decoding="async"></picture><figcaption>In rows, at prayer</figcaption></figure>
+      <figure class="shot shot--b" data-speed="0.4"><picture><source type="image/avif" srcset="assets/img/night-g-arch.avif"><img src="assets/img/night-g-arch.webp" width="736" height="920" alt="The green dome seen through a mosque’s arches" loading="lazy" decoding="async"></picture><figcaption>Through the arch</figcaption></figure>
+      <figure class="shot shot--c" data-speed="0.25"><picture><source type="image/avif" srcset="assets/img/night-g-minarets.avif"><img src="assets/img/night-g-minarets.webp" width="736" height="981" alt="Minarets and a dome in the evening light" loading="lazy" decoding="async"></picture><figcaption>In the evening light</figcaption></figure>
+      <figure class="shot shot--d" data-speed="0.55"><picture><source type="image/avif" srcset="assets/img/night-g-mat.avif"><img src="assets/img/night-g-mat.webp" width="626" height="920" alt="A man sitting on his prayer mat, seen from above" loading="lazy" decoding="async"></picture><figcaption>Between prayers</figcaption></figure>
+      <figure class="shot shot--e" data-speed="0.3"><picture><source type="image/avif" srcset="assets/img/night-g-domes.avif"><img src="assets/img/night-g-domes.webp" width="400" height="533" alt="Silver and green domes against a blue sky" loading="lazy" decoding="async"></picture><figcaption>Under the domes</figcaption></figure>
+      <figure class="shot shot--f" data-speed="0.18"><picture><source type="image/avif" srcset="assets/img/night-g-dunes.avif"><img src="assets/img/night-g-dunes.webp" width="736" height="491" alt="Smooth sand dunes in soft light" loading="lazy" decoding="async"></picture><figcaption>The quiet of the desert</figcaption></figure>
+    </div>
+    <div class="lookbook__center">
+      <div class="lookbook__wordbox fillbox"><h2 class="lookbook__word display fill" style="--len:9" id="gallery-title">Come back</h2></div>
+      <p class="lookbook__text">At home, in the masjid, before Fajr or after ʿIshāʾ. Wherever you read, the page waits where you stopped.</p>
+      <a class="link lookbook__link" href="mailto:quranfocusapp@gmail.com?subject=Tell%20me%20when%20Qur%E2%80%99an%20Focus%20is%20out" data-appstore><span data-launch-label="Download on the App Store">Coming soon to the App Store: tell me when</span></a>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="faq__card card on-cream marks">
+      <div class="faq__head">
+        <h2 class="h2" id="faq-title" data-reveal="up">Asked before beginning</h2>
+        <p class="muted">Anything else? Write to <a class="link" href="mailto:quranfocusapp@gmail.com">quranfocusapp@gmail.com</a>.</p>
+      </div>
+      <div class="faq__list">
+        <details class="qa"><summary><span class="qa__q">Does it make me read slowly?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>It asks you to. The words turn blue only as you say them, a missed word is underlined in red to read again, and if you read too fast a gold card appears: “Slow down and read clearly. Give the Qur’an its due time.”</p></div></details>
+        <details class="qa"><summary><span class="qa__q">Does it check my tajwīd?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>No. It compares the words you read with the muṣḥaf. It does not check ḥarakāt or tajwīd.</p></div></details>
+        <details class="qa"><summary><span class="qa__q">Is my voice recorded or sent anywhere?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>No. Recognition runs on your iPhone, without the internet. The audio is never saved or sent, and there is no account.</p></div></details>
+        <details class="qa"><summary><span class="qa__q">How much do I read each day?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>You choose: from half a page to three pages, or more, up to a juz’. Each day carries on from where you stopped.</p></div></details>
+        <details class="qa"><summary><span class="qa__q">What if I need an app before I have read?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Keep saved minutes by reading a little extra. And blocking can always be turned off: iPhone Settings → Screen Time → Apps with Screen Time Access → Qur’an Focus.</p></div></details>
+        <details class="qa"><summary><span class="qa__q">Is it free?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>Yes. Reading, checking, saving your place, unlocking and reminders are free and never depend on a purchase; the free plan blocks one app at a time. Plus adds unlimited apps, categories and websites and your reading statistics.</p></div></details>
+        <details class="qa"><summary><span class="qa__q">Which devices?</span><span class="qa__icon" aria-hidden="true"></span></summary><div class="qa__a"><p>iPhone with iOS 18 or later. It is not on Android or iPad.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- HELP AND CONTACT -->
+  <section id="visit" aria-labelledby="visit-title">
+    <div class="visit__card card on-green marks">
+      <div class="visit__wordbox fillbox"><h2 class="visit__word display fill" style="--len:10" id="visit-title">Write to us</h2></div>
+      <div class="visit__grid">
+        <div class="visit__info">
+          <p class="lead">A question, a problem, or a word that wasn’t caught: write, and a person reads it.</p>
+          <dl class="hours">
+            <div><dt>E-mail</dt><dd><a class="link" href="mailto:quranfocusapp@gmail.com">quranfocusapp@gmail.com</a></dd></div>
+            <div><dt>Support</dt><dd><a class="link" href="support/">quranfocus.io/support</a></dd></div>
+            <div><dt>Privacy</dt><dd><a class="link" href="privacy/">quranfocus.io/privacy</a></dd></div>
+            <div><dt>TestFlight</dt><dd>Screenshot, then Share Beta Feedback</dd></div>
+          </dl>
+        </div>
+        <figure class="visit__photo print" data-parallax><picture><source type="image/avif" srcset="assets/img/night-visit-phone.avif"><img src="assets/img/night-visit-phone.webp" width="736" height="981" alt="A phone on a stone table beside a cup of coffee" loading="lazy" decoding="async"></picture></figure>
+        <div class="visit__help">
+          <h3 class="h3">Quick help</h3>
+          <p><b>Need an app now?</b> iPhone Settings → Screen Time → Apps with Screen Time Access → Qur’an Focus turns blocking off. Turn it on again in the app later.</p>
+          <p><b>Words not caught?</b> Read a little louder and closer, in a quiet place. Settings → Reading → How checking works.</p>
+          <p><b>No reminders?</b> iPhone Settings → Apps → Qur’an Focus → Notifications → Allow Notifications.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
+
+<footer class="foot">
+  <a class="foot__brand" href="#hero">Qur’an Focus</a>
+  <nav class="foot__nav" aria-label="Footer">
+    <a class="link" href="#rails">The app</a><a class="link" href="#slow">Read slowly</a><a class="link" href="#prices">Pricing</a><a class="link" href="support/">Support</a><a class="link" href="privacy/">Privacy</a><a class="link" href="credits/">Credits</a>
+  </nav>
+  <p class="foot__small"><span>© 2026 Qur’an Focus · Read first, then your apps.</span><span>Ayat in Pickthall’s 1930 translation. Photographs: <a class="link" href="credits/">credits</a>. Apple, iPhone and Screen Time are trademarks of Apple Inc.</span></p>
+</footer>
+
+<!-- PHONE TAB BAR (≤760px): the page as an app -->
+<nav class="tabbar" aria-label="Quick links" data-tabbar>
+  <a href="#rails" data-tab="rails"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="8" height="14" rx="2"/><rect x="13" y="5" width="8" height="14" rx="2"/></svg><span>The app</span></a>
+  <a href="#slow" data-tab="slow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16c0-4.4 3.6-8 8-8s8 3.6 8 8z"/><path d="M19 14c1.2-.4 2.2-1.6 3-1.4"/><path d="M6 16l-1 3M15.5 16l1 3"/><path d="M7.5 11.5l2 2 1.8-2.6 1.8 2.6 2-2"/></svg><span>Slowly</span></a>
+  <a class="tabbar-get" href="mailto:quranfocusapp@gmail.com?subject=Tell%20me%20when%20Qur%E2%80%99an%20Focus%20is%20out" data-appstore><img src="assets/img/logo-96.png" width="52" height="52" alt=""><span data-launch-label="Get the app">Coming soon</span></a>
+  <a href="#prices" data-tab="prices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.4"/></svg><span>Pricing</span></a>
+  <button type="button" data-more aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg><span data-more-label>More</span></button>
+</nav>
 </body>
 </html>
