@@ -1,4 +1,4 @@
-/* Qur’an Focus · design option "Night" (D107): ink, the app's green, cream and olive, Gabarito set heavy.
+/* Tilawah Key · design option "Night" (D107): ink, the app's green, cream and olive, Gabarito set heavy.
    Its interactions follow instalanding.ai's Ostler page: a hero card that shrinks as its big word springs apart, a
    pinned sideways rail, a knockout word you zoom into, stacked step cards, rows that wipe in, a quote marquee and
    drifting photographs. No libraries: night.js does the motion; with reduced motion the page simply stacks. */
@@ -321,7 +321,7 @@ main > * + * { margin-top: var(--gap); }
   .hdr__cta { display: none; }
   .hdr__nav { position: fixed; top: calc(var(--head) + 6px); left: var(--gap); right: var(--gap); flex-direction: column; gap: 4px; padding: 22px 24px 26px; border-radius: var(--r); background: var(--cream); color: var(--ink); font-family: var(--font-display); font-weight: 800; font-size: 30px; opacity: 0; visibility: hidden; transform: translateY(-10px); transition: opacity 0.3s, transform 0.3s var(--out), visibility 0.3s; }
   .hdr.is-open .hdr__nav { opacity: 1; visibility: visible; transform: none; }
-  /* The hero stays one screen tall and pinned, so "Focus" can fly apart on a phone too. */
+  /* The hero stays one screen tall and pinned, so "Tilawah" can fly apart on a phone too. */
   .hero__card { display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; gap: 14px; height: calc(100svh - var(--head) - 2 * var(--gap)); min-height: 560px; padding-top: calc(31vw + 12px); padding-bottom: 24px; }
   .hero__info { width: auto; gap: 10px; }
   .hero__lead { font-size: 15px; }

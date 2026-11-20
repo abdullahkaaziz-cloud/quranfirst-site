@@ -1,4 +1,4 @@
-# Qur'an Focus. Every page here is public; search engines and AI assistants are welcome to read and cite it.
+# Tilawah Key. Every page here is public; search engines and AI assistants are welcome to read and cite it.
 User-agent: *
 Allow: /
 

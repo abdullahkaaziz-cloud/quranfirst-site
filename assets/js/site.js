@@ -1,4 +1,4 @@
-// Qur’an Focus · design option "Night": the scroll-linked motion, in plain JavaScript (no GSAP, no Lenis). Without the
+// Tilawah Key · design option "Night": the scroll-linked motion, in plain JavaScript (no GSAP, no Lenis). Without the
 // `motion` class (reduced motion) only the menu, the progress bar and the reveals run, and the page simply stacks.
 (function () {
   "use strict";
@@ -104,7 +104,7 @@
     bar.style.transform = "scaleX(" + (max > 0 ? window.scrollY / max : 0).toFixed(4) + ")";
     if (!motion) return;
 
-    // Hero: the card settles back and tilts while "Focus" springs apart, letter by letter.
+    // Hero: the card settles back and tilts while "Tilawah" springs apart, letter by letter.
     if (hero && heroCard && getComputedStyle(heroCard).position === "sticky") {
       var p = progressOf(hero);
       heroCard.style.transform = "scale(" + (1 - 0.1 * p).toFixed(4) + ") rotate(" + (-1.6 * p).toFixed(3) + "deg)";

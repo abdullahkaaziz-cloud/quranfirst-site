@@ -1,14 +1,15 @@
-# Qur'an Focus
+# Tilawah Key
 
-> An iPhone app that keeps the apps you choose closed until you have read your daily portion of the Qur'an aloud, on the printed King Fahd Madinah mushaf (Hafs, 604 pages). Recognition runs on the iPhone, offline; the words turn blue as they are read, a missed word is underlined in red to read again, and a card asks the reader to slow down when they read too fast ("Give the Qur'an its due time").
+> An iPhone app that keeps the apps you choose closed until you have recited your daily portion of the Qur'an aloud, on the printed King Fahd Madinah mushaf (Hafs, 604 pages): read from the page, or revised from memory (hifdh) with every word hidden in its place until it is recited. Recognition runs on the iPhone, offline; the words turn blue as they are read, a missed word is underlined in red to read again, and a card asks the reader to slow down when they read too fast ("Give the Qur'an its due time").
 
 Key facts:
 - Platform: iPhone, iOS 18 or later. Not on Android or iPad.
-- Blocking uses Apple's Screen Time, for the person's own choice on their own iPhone. It can be turned off at any time in iPhone Settings → Screen Time → Apps with Screen Time Access → Qur'an Focus.
+- Blocking uses Apple's Screen Time, for the person's own choice on their own iPhone. It can be turned off at any time in iPhone Settings → Screen Time → Apps with Screen Time Access → Tilawah Key.
 - Daily portion: from half a page to three pages, or more up to a juz' (20 pages), carried on from where the reader stopped.
+- Hifdh revision: the person says what they have memorised (juz, surahs or pages); each day's revision, from half a page to five pages, carries on through it, on the printed page with the words hidden until recited.
 - Checking compares the words read with the mushaf. It does not check harakat or tajwid.
 - Privacy: no account, no advertising, no tracking; the voice is never recorded, kept or sent. Usage data only if the person says yes.
-- Price: free to use (reading, checking, progress, streak, unlocking, reminders; one blocked app at a time). Qur'an Focus Plus, optional: unlimited apps, categories and websites, a reading calendar, weekly history, a finish date and the Deen vs Dunya report; £4.99 a month or £39.99 a year in the UK, 7 days free for new subscribers.
+- Price: free to use (reading, checking, progress, streak, unlocking, reminders; one blocked app at a time). Tilawah Key Plus, optional: unlimited apps, categories and websites, a reading calendar, weekly history, a finish date and the Deen vs Dunya report; £4.99 a month or £39.99 a year in the UK, 7 days free for new subscribers.
 - Contact: quranfocusapp@gmail.com
 
 ## Pages
