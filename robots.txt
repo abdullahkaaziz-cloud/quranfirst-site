@@ -2,4 +2,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://quranfocus.io/sitemap.xml
+Sitemap: https://tilawahkey.com/sitemap.xml

@@ -13,7 +13,7 @@ Key facts:
 - Contact: quranfocusapp@gmail.com
 
 ## Pages
-- [Home](https://quranfocus.io/): what the app does, how it works, pricing and questions
-- [Support](https://quranfocus.io/support/): help with blocking, recognition and reminders
-- [Privacy policy](https://quranfocus.io/privacy/): what stays on the iPhone and what can leave it
-- [Credits](https://quranfocus.io/credits/): photographs, fonts and translation
+- [Home](https://tilawahkey.com/): what the app does, how it works, pricing and questions
+- [Support](https://tilawahkey.com/support/): help with blocking, recognition and reminders
+- [Privacy policy](https://tilawahkey.com/privacy/): what stays on the iPhone and what can leave it
+- [Credits](https://tilawahkey.com/credits/): photographs, fonts and translation
