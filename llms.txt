@@ -10,7 +10,7 @@ Key facts:
 - Checking compares the words read with the mushaf. It does not check harakat or tajwid.
 - Privacy: no account, no advertising, no tracking; the voice is never recorded, kept or sent. Usage data only if the person says yes.
 - Price: free to use (reading, checking, progress, streak, unlocking, reminders; one blocked app at a time). Tilawah Key Plus, optional: unlimited apps, categories and websites, a reading calendar, weekly history, a finish date and the Deen vs Dunya report; £4.99 a month or £39.99 a year in the UK, 7 days free for new subscribers.
-- Contact: quranfocusapp@gmail.com
+- Contact: hello@tilawahkey.com
 
 ## Pages
 - [Home](https://tilawahkey.com/): what the app does, how it works, pricing and questions
